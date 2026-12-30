@@ -1,0 +1,139 @@
+- generic [ref=f7e3] [box=0,100,1270,831]:
+  - generic [box=0,100,1270,0]:
+    - complementary [ref=f7e4] [box=0,0,256,720]:
+      - navigation "Sidepanel" [ref=f7e5] [box=0,0,256,720]:
+        - generic [ref=f7e6] [box=0,0,256,103]:
+          - link [ref=f7e7] [cursor=pointer] [box=0,0,256,103]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=f7e9] [box=16,24,182,50]
+          - text: 
+        - generic [ref=f7e10] [box=0,103,256,617]:
+          - generic [ref=f7e11] [box=0,103,256,54]:
+            - generic [ref=f7e12] [box=0,103,286,44]:
+              - textbox "Search" [ref=f7e15] [box=46,118,176,20]
+              - button "" [ref=f7e16] [cursor=pointer] [box=243,110,25,25]
+            - separator [ref=f7e18] [box=16,151,214,1]
+          - list [ref=f7e19] [box=0,157,256,456]:
+            - listitem [ref=f7e20] [box=0,157,246,38]:
+              - link "Admin" [ref=f7e21] [cursor=pointer] [box=0,157,246,38]:
+                - /url: /web/index.php/admin/viewAdminModule
+            - listitem [ref=f7e25] [box=0,195,246,38]:
+              - link "PIM" [ref=f7e26] [cursor=pointer] [box=0,195,246,38]:
+                - /url: /web/index.php/pim/viewPimModule
+            - listitem [ref=f7e41] [box=0,233,246,38]:
+              - link "Leave" [ref=f7e42] [cursor=pointer] [box=0,233,246,38]:
+                - /url: /web/index.php/leave/viewLeaveModule
+            - listitem [ref=f7e46] [box=0,271,246,38]:
+              - link "Time" [ref=f7e47] [cursor=pointer] [box=0,271,246,38]:
+                - /url: /web/index.php/time/viewTimeModule
+            - listitem [ref=f7e54] [box=0,309,246,38]:
+              - link "Recruitment" [ref=f7e55] [cursor=pointer] [box=0,309,246,38]:
+                - /url: /web/index.php/recruitment/viewRecruitmentModule
+            - listitem [ref=f7e62] [box=0,347,246,38]:
+              - link "My Info" [ref=f7e63] [cursor=pointer] [box=0,347,246,38]:
+                - /url: /web/index.php/pim/viewMyDetails
+            - listitem [ref=f7e70] [box=0,385,246,38]:
+              - link "Performance" [ref=f7e71] [cursor=pointer] [box=0,385,246,38]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+            - listitem [ref=f7e80] [box=0,423,246,38]:
+              - link "Dashboard" [ref=f7e81] [cursor=pointer] [box=0,423,246,38]:
+                - /url: /web/index.php/dashboard/index
+            - listitem [ref=f7e85] [box=0,461,246,38]:
+              - link "Directory" [ref=f7e86] [cursor=pointer] [box=0,461,246,38]:
+                - /url: /web/index.php/directory/viewDirectory
+            - listitem [ref=f7e90] [box=0,499,246,38]:
+              - link "Maintenance" [ref=f7e91] [cursor=pointer] [box=0,499,246,38]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+            - listitem [ref=f7e96] [box=0,537,246,38]:
+              - link "Claim" [ref=f7e97] [cursor=pointer] [box=0,537,246,38]:
+                - /url: /web/index.php/claim/viewClaimModule
+            - listitem [ref=f7e105] [box=0,575,246,38]:
+              - link "Buzz" [ref=f7e106] [cursor=pointer] [box=0,575,246,38]:
+                - /url: /web/index.php/buzz/viewBuzz
+    - banner [ref=f7e110] [box=0,0,1270,100]:
+      - generic [ref=f7e111] [box=0,0,1270,66]:
+        - generic [ref=f7e112] [box=304,8,580,50]:
+          - text: 
+          - generic [ref=f7e113] [box=304,24,117,19]:
+            - heading "Time" [level=6] [ref=f7e114] [box=304,24,32,19]
+            - heading "/ Timesheets" [level=6] [ref=f7e115] [box=340,24,81,19]
+        - link [ref=f7e117] [box=909,11,116,47]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=f7e118] [cursor=pointer] [box=909,11,116,47]
+        - list [ref=f7e124] [box=1000,6,222,54]:
+          - listitem [ref=f7e125] [box=1040,6,182,54]:
+            - generic [ref=f7e126] [cursor=pointer] [box=1040,6,182,54]:
+              - img "profile picture" [ref=f7e127] [box=1040,6,53,54]
+              - paragraph [ref=f7e128] [box=1101,25,91,16]: zzprobe zzprobe
+              - generic [ref=f7e129] [box=1192,25,18,16]: 
+      - navigation "Topbar Menu" [ref=f7e131] [box=304,74,918,36]:
+        - list [ref=f7e132] [box=304,74,918,36]:
+          - listitem [ref=f7e133] [cursor=pointer] [box=304,74,101,35]:
+            - generic [ref=f7e134] [box=316,84,77,16]:
+              - text: Timesheets
+              - generic [ref=f7e135] [box=381,84,12,16]: 
+          - listitem [ref=f7e136] [cursor=pointer] [box=420,74,102,35]:
+            - generic [ref=f7e137] [box=432,84,78,16]:
+              - text: Attendance
+              - generic [ref=f7e138] [box=499,84,12,16]: 
+          - listitem [ref=f7e139] [cursor=pointer] [box=538,74,83,35]:
+            - generic [ref=f7e140] [box=550,84,59,16]:
+              - text: Reports
+              - generic [ref=f7e141] [box=596,84,12,16]: 
+          - listitem [ref=f7e142] [cursor=pointer] [box=635,74,101,35]:
+            - generic [ref=f7e143] [box=647,84,77,16]:
+              - text: Project Info
+              - generic [ref=f7e144] [box=712,84,12,16]: 
+          - button "" [ref=f7e146] [cursor=pointer] [box=1186,74,36,36]
+  - generic [ref=f7e148] [box=256,100,1014,831]:
+    - generic [ref=f7e150] [box=304,132,918,714]:
+      - generic [ref=f7e151] [box=304,156,918,218]:
+        - heading "Select Employee" [level=6] [ref=f7e152] [box=329,181,868,21]
+        - separator [ref=f7e153] [box=329,210,868,1]
+        - generic [ref=f7e154] [box=329,219,868,130]:
+          - generic [ref=f7e158] [box=331,219,420,67]:
+            - generic [ref=f7e159] [box=331,219,420,16]: Employee Name*
+            - textbox "Type for hints..." [ref=f7e164] [box=332,244,419,40]
+          - separator [ref=f7e165] [box=329,310,868,1]
+          - generic [ref=f7e166] [box=329,319,868,30]:
+            - paragraph [ref=f7e167] [box=329,319,58,30]: "* Required"
+            - button "View" [ref=f7e168] [cursor=pointer] [box=1097,319,100,30]
+      - generic [ref=f7e169] [box=304,392,918,430]:
+        - heading "Timesheets Pending Action" [level=6] [ref=f7e171] [box=329,417,206,21]
+        - generic [ref=f7e172] [box=304,463,918,72]:
+          - separator [ref=f7e173] [box=329,463,868,1]
+          - generic [ref=f7e174] [box=304,464,918,71]: (4) Records Found
+        - table [ref=f7e177] [box=312,543,902,221]:
+          - rowgroup [ref=f7e178] [box=312,543,902,26]:
+            - row [ref=f7e179] [box=312,543,902,26]:
+              - columnheader "Employee Name" [ref=f7e180] [box=329,543,350,26]
+              - columnheader "Timesheet Period" [ref=f7e181] [box=679,543,350,26]
+              - columnheader "Actions" [ref=f7e182] [box=1029,543,180,26]
+          - rowgroup [ref=f7e183] [box=312,569,902,195]:
+            - row [ref=f7e185] [box=312,569,902,45]:
+              - cell "zzprobe zzprobe" [ref=f7e186] [box=329,579,350,26]
+              - cell "2026-28-12 - 2027-03-01" [ref=f7e188] [box=679,579,350,26]
+              - cell "View" [ref=f7e190] [box=1029,572,180,40]:
+                - button "View" [ref=f7e192] [cursor=pointer] [box=1034,577,100,30]
+            - row [ref=f7e194] [box=312,619,902,45]:
+              - cell "zzprobe zzprobe" [ref=f7e195] [box=329,629,350,26]
+              - cell "2023-16-01 - 2023-22-01" [ref=f7e197] [box=679,629,350,26]
+              - cell "View" [ref=f7e199] [box=1029,622,180,40]:
+                - button "View" [ref=f7e201] [cursor=pointer] [box=1034,627,100,30]
+            - row [ref=f7e203] [box=312,669,902,45]:
+              - cell "zzprobe zzprobe" [ref=f7e204] [box=329,679,350,26]
+              - cell "2022-15-08 - 2022-21-08" [ref=f7e206] [box=679,679,350,26]
+              - cell "View" [ref=f7e208] [box=1029,672,180,40]:
+                - button "View" [ref=f7e210] [cursor=pointer] [box=1034,677,100,30]
+            - row [ref=f7e212] [box=312,719,902,45]:
+              - cell "zzprobe zzprobe" [ref=f7e213] [box=329,729,350,26]
+              - cell "2020-14-09 - 2020-20-09" [ref=f7e215] [box=679,729,350,26]
+              - cell "View" [ref=f7e217] [box=1029,722,180,40]:
+                - button "View" [ref=f7e219] [cursor=pointer] [box=1034,727,100,30]
+    - generic [ref=f7e221] [box=256,878,1014,53]:
+      - paragraph [ref=f7e222] [box=304,878,918,17]: OrangeHRM OS 5.9.1
+      - paragraph [ref=f7e223] [box=304,896,918,17]:
+        - text: © 2005 - 2026
+        - link "OrangeHRM, Inc" [ref=f7e224] [cursor=pointer] [box=704,896,95,17]:
+          - /url: http://www.orangehrm.com/
+        - text: . All rights reserved.

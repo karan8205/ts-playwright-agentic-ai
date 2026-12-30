@@ -1,0 +1,289 @@
+- generic [ref=f14e3] [box=0,100,1270,3805]:
+  - generic [box=0,100,1270,0]:
+    - complementary [ref=f14e4] [box=0,0,256,720]:
+      - navigation "Sidepanel" [ref=f14e5] [box=0,0,256,720]:
+        - generic [ref=f14e6] [box=0,0,256,103]:
+          - link [ref=f14e7] [cursor=pointer] [box=0,0,256,103]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=f14e9] [box=16,24,182,50]
+          - text: 
+        - generic [ref=f14e10] [box=0,103,256,617]:
+          - generic [ref=f14e11] [box=0,103,256,54]:
+            - generic [ref=f14e12] [box=0,103,286,44]:
+              - textbox "Search" [ref=f14e15] [box=46,118,176,20]
+              - button "" [ref=f14e16] [cursor=pointer] [box=243,110,25,25]
+            - separator [ref=f14e18] [box=16,151,214,1]
+          - list [ref=f14e19] [box=0,157,256,456]:
+            - listitem [ref=f14e20] [box=0,157,246,38]:
+              - link "Admin" [ref=f14e21] [cursor=pointer] [box=0,157,246,38]:
+                - /url: /web/index.php/admin/viewAdminModule
+            - listitem [ref=f14e25] [box=0,195,246,38]:
+              - link "PIM" [ref=f14e26] [cursor=pointer] [box=0,195,246,38]:
+                - /url: /web/index.php/pim/viewPimModule
+            - listitem [ref=f14e41] [box=0,233,246,38]:
+              - link "Leave" [ref=f14e42] [cursor=pointer] [box=0,233,246,38]:
+                - /url: /web/index.php/leave/viewLeaveModule
+            - listitem [ref=f14e46] [box=0,271,246,38]:
+              - link "Time" [ref=f14e47] [cursor=pointer] [box=0,271,246,38]:
+                - /url: /web/index.php/time/viewTimeModule
+            - listitem [ref=f14e54] [box=0,309,246,38]:
+              - link "Recruitment" [ref=f14e55] [cursor=pointer] [box=0,309,246,38]:
+                - /url: /web/index.php/recruitment/viewRecruitmentModule
+            - listitem [ref=f14e62] [box=0,347,246,38]:
+              - link "My Info" [ref=f14e63] [cursor=pointer] [box=0,347,246,38]:
+                - /url: /web/index.php/pim/viewMyDetails
+            - listitem [ref=f14e70] [box=0,385,246,38]:
+              - link "Performance" [ref=f14e71] [cursor=pointer] [box=0,385,246,38]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+            - listitem [ref=f14e80] [box=0,423,246,38]:
+              - link "Dashboard" [ref=f14e81] [cursor=pointer] [box=0,423,246,38]:
+                - /url: /web/index.php/dashboard/index
+            - listitem [ref=f14e85] [box=0,461,246,38]:
+              - link "Directory" [ref=f14e86] [cursor=pointer] [box=0,461,246,38]:
+                - /url: /web/index.php/directory/viewDirectory
+            - listitem [ref=f14e90] [box=0,499,246,38]:
+              - link "Maintenance" [ref=f14e91] [cursor=pointer] [box=0,499,246,38]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+            - listitem [ref=f14e96] [box=0,537,246,38]:
+              - link "Claim" [ref=f14e97] [cursor=pointer] [box=0,537,246,38]:
+                - /url: /web/index.php/claim/viewClaimModule
+            - listitem [ref=f14e105] [box=0,575,246,38]:
+              - link "Buzz" [ref=f14e106] [cursor=pointer] [box=0,575,246,38]:
+                - /url: ""
+    - banner [ref=f14e110] [box=0,0,1270,100]:
+      - generic [ref=f14e111] [box=0,0,1270,66]:
+        - generic [ref=f14e112] [box=304,8,580,50]:
+          - text: 
+          - heading "Buzz" [level=6] [ref=f14e114] [box=304,24,32,19]
+        - link [ref=f14e116] [box=909,11,116,47]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=f14e117] [cursor=pointer] [box=909,11,116,47]
+        - list [ref=f14e123] [box=1000,6,222,54]:
+          - listitem [ref=f14e124] [box=1040,6,182,54]:
+            - generic [ref=f14e125] [cursor=pointer] [box=1040,6,182,54]:
+              - img "profile picture" [ref=f14e126] [box=1040,6,53,54]
+              - paragraph [ref=f14e127] [box=1101,25,91,16]: zzprobe zzprobe
+              - generic [ref=f14e128] [box=1192,25,18,16]: 
+      - navigation "Topbar Menu" [ref=f14e130] [box=304,74,918,36]:
+        - list [ref=f14e131] [box=304,74,918,36]:
+          - button "" [ref=f14e133] [cursor=pointer] [box=1186,74,36,36]
+  - generic [ref=f14e135] [box=256,100,1014,3805]:
+    - generic [ref=f14e137] [box=294,132,938,3688]:
+      - generic [ref=f14e139] [box=306,132,565,3688]:
+        - paragraph [ref=f14e140] [box=306,132,565,21]: Buzz Newsfeed
+        - generic [ref=f14e141] [box=306,161,565,160]:
+          - generic [ref=f14e142] [box=331,186,515,45]:
+            - img "profile picture" [ref=f14e144] [box=331,186,45,45]
+            - generic [ref=f14e147] [box=392,186,454,43]:
+              - textbox "What's on your mind?" [ref=f14e148] [box=398,193,330,30]
+              - button "Post" [ref=f14e150] [cursor=pointer] [box=740,193,100,30]
+          - separator [ref=f14e151] [box=331,239,515,1]
+          - generic [ref=f14e152] [box=331,248,515,48]:
+            - button "Share Photos" [ref=f14e153] [cursor=pointer] [box=366,248,191,48]
+            - button "Share Video" [ref=f14e155] [cursor=pointer] [box=628,248,183,48]
+        - generic [ref=f14e157] [box=306,337,565,45]:
+          - button " Most Recent Posts" [ref=f14e158] [cursor=pointer] [box=306,337,183,45]:
+            - generic [ref=f14e159] [box=329,350,14,19]: 
+            - text: Most Recent Posts
+          - button " Most Liked Posts" [ref=f14e160] [cursor=pointer] [box=497,337,183,45]:
+            - generic [ref=f14e161] [box=525,350,14,19]: 
+            - text: Most Liked Posts
+          - button " Most Commented Posts" [ref=f14e162] [cursor=pointer] [box=688,337,183,45]:
+            - generic [ref=f14e163] [box=714,343,14,19]: 
+            - text: Most Commented Posts
+        - generic [ref=f14e164] [box=296,398,585,3422]:
+          - generic [ref=f14e166] [box=308,398,561,590]:
+            - generic [ref=f14e167] [box=324,414,529,54]:
+              - generic [ref=f14e168] [box=324,414,529,45]:
+                - generic [ref=f14e169] [box=324,414,184,45]:
+                  - img "profile picture" [ref=f14e171] [box=324,414,45,45]
+                  - generic [ref=f14e172] [box=385,420,123,32]:
+                    - paragraph [ref=f14e173] [box=385,420,123,16]: zzprobe zzprobe
+                    - paragraph [ref=f14e174] [box=385,436,123,16]: 2026-29-12 06:05 PM
+                - listitem [ref=f14e176] [box=817,418,36,36]:
+                  - button "" [ref=f14e177] [cursor=pointer] [box=817,418,36,36]
+              - separator [ref=f14e179] [box=324,467,529,1]
+            - generic [ref=f14e181] [box=324,476,529,440]:
+              - paragraph [ref=f14e182] [box=324,476,529,21]: Helio OH-18 photo post my8ouwrk5a23
+              - generic [ref=f14e185] [cursor=pointer] [box=324,515,529,401]
+            - generic [ref=f14e187] [box=324,916,529,56]:
+              - generic [ref=f14e188] [box=324,932,118,40]:
+                - img [ref=f14e190] [cursor=pointer] [box=324,932,36,36]
+                - button "" [ref=f14e215] [cursor=pointer] [box=365,934,36,36]
+                - button "" [ref=f14e217] [cursor=pointer] [box=406,934,36,36]
+              - generic [ref=f14e219] [box=731,932,122,37]:
+                - generic [ref=f14e220] [box=731,932,122,21]:
+                  - generic [ref=f14e221] [box=780,935,16,15]: 
+                  - paragraph [ref=f14e222] [box=801,932,52,21]: 0 Likes
+                - generic [ref=f14e223] [box=731,953,122,16]:
+                  - paragraph [ref=f14e224] [cursor=pointer] [box=731,953,68,16]: 0 Comments
+                  - text: ‚
+                  - paragraph [ref=f14e225] [box=806,953,47,16]: 0 Shares
+          - generic [ref=f14e227] [box=308,1004,561,694]:
+            - generic [ref=f14e228] [box=324,1020,529,54]:
+              - generic [ref=f14e229] [box=324,1020,529,45]:
+                - generic [ref=f14e230] [box=324,1020,184,45]:
+                  - img "profile picture" [ref=f14e232] [box=324,1020,45,45]
+                  - generic [ref=f14e233] [box=385,1026,123,32]:
+                    - paragraph [ref=f14e234] [box=385,1026,123,16]: zzprobe zzprobe
+                    - paragraph [ref=f14e235] [box=385,1042,123,16]: 2026-29-12 06:01 PM
+                - listitem [ref=f14e237] [box=817,1024,36,36]:
+                  - button "" [ref=f14e238] [cursor=pointer] [box=817,1024,36,36]
+              - separator [ref=f14e240] [box=324,1073,529,1]
+            - generic [ref=f14e245] [cursor=pointer] [box=324,1081,529,544]
+            - generic [ref=f14e247] [box=324,1625,529,56]:
+              - generic [ref=f14e248] [box=324,1641,118,40]:
+                - img [ref=f14e250] [cursor=pointer] [box=324,1641,36,36]
+                - button "" [ref=f14e275] [cursor=pointer] [box=365,1643,36,36]
+                - button "" [ref=f14e277] [cursor=pointer] [box=406,1643,36,36]
+              - generic [ref=f14e279] [box=731,1641,122,37]:
+                - generic [ref=f14e280] [box=731,1641,122,21]:
+                  - generic [ref=f14e281] [box=780,1645,16,15]: 
+                  - paragraph [ref=f14e282] [box=801,1641,52,21]: 0 Likes
+                - generic [ref=f14e283] [box=731,1663,122,16]:
+                  - paragraph [ref=f14e284] [cursor=pointer] [box=731,1663,68,16]: 0 Comments
+                  - text: ‚
+                  - paragraph [ref=f14e285] [box=806,1663,47,16]: 0 Shares
+          - generic [ref=f14e287] [box=308,1713,561,590]:
+            - generic [ref=f14e288] [box=324,1729,529,54]:
+              - generic [ref=f14e289] [box=324,1729,529,45]:
+                - generic [ref=f14e290] [box=324,1729,184,45]:
+                  - img "profile picture" [ref=f14e292] [box=324,1729,45,45]
+                  - generic [ref=f14e293] [box=385,1736,123,32]:
+                    - paragraph [ref=f14e294] [box=385,1736,123,16]: zzprobe zzprobe
+                    - paragraph [ref=f14e295] [box=385,1752,123,16]: 2026-29-12 05:56 PM
+                - listitem [ref=f14e297] [box=817,1734,36,36]:
+                  - button "" [ref=f14e298] [cursor=pointer] [box=817,1734,36,36]
+              - separator [ref=f14e300] [box=324,1782,529,1]
+            - generic [ref=f14e302] [box=324,1791,529,440]:
+              - paragraph [ref=f14e303] [box=324,1791,529,21]: Helio OH-18 photo post my8okj1ct5n5
+              - generic [ref=f14e306] [cursor=pointer] [box=324,1830,529,401]
+            - generic [ref=f14e308] [box=324,2231,529,56]:
+              - generic [ref=f14e309] [box=324,2247,118,40]:
+                - img [ref=f14e311] [cursor=pointer] [box=324,2247,36,36]
+                - button "" [ref=f14e336] [cursor=pointer] [box=365,2249,36,36]
+                - button "" [ref=f14e338] [cursor=pointer] [box=406,2249,36,36]
+              - generic [ref=f14e340] [box=731,2247,122,37]:
+                - generic [ref=f14e341] [box=731,2247,122,21]:
+                  - generic [ref=f14e342] [box=780,2250,16,15]: 
+                  - paragraph [ref=f14e343] [box=801,2247,52,21]: 0 Likes
+                - generic [ref=f14e344] [box=731,2269,122,16]:
+                  - paragraph [ref=f14e345] [cursor=pointer] [box=731,2269,68,16]: 0 Comments
+                  - text: ‚
+                  - paragraph [ref=f14e346] [box=806,2269,47,16]: 0 Shares
+          - generic [ref=f14e348] [box=308,2319,561,320]:
+            - generic [ref=f14e349] [box=324,2335,529,54]:
+              - generic [ref=f14e350] [box=324,2335,529,45]:
+                - generic [ref=f14e351] [box=324,2335,185,45]:
+                  - img "profile picture" [ref=f14e353] [box=324,2335,45,45]
+                  - generic [ref=f14e354] [box=385,2342,124,32]:
+                    - paragraph [ref=f14e355] [box=385,2342,124,16]: zzprobe zzprobe
+                    - paragraph [ref=f14e356] [box=385,2358,124,16]: 2020-08-10 09:08 AM
+                - listitem [ref=f14e358] [box=817,2340,36,36]:
+                  - button "" [ref=f14e359] [cursor=pointer] [box=817,2340,36,36]
+              - separator [ref=f14e361] [box=324,2388,529,1]
+            - paragraph [ref=f14e364] [box=324,2397,529,171]: "Hi All; Linda has been blessed with a baby boy! Linda: With love, we welcome your dear new baby to this world. Congratulations!"
+            - generic [ref=f14e365] [box=324,2568,529,56]:
+              - generic [ref=f14e366] [box=324,2584,118,40]:
+                - img [ref=f14e368] [cursor=pointer] [box=324,2584,36,36]
+                - button "" [ref=f14e393] [cursor=pointer] [box=365,2586,36,36]
+                - button "" [ref=f14e395] [cursor=pointer] [box=406,2586,36,36]
+              - generic [ref=f14e397] [box=731,2584,122,37]:
+                - generic [ref=f14e398] [box=731,2584,122,21]:
+                  - generic [ref=f14e399] [box=780,2587,16,15]: 
+                  - paragraph [ref=f14e400] [box=801,2584,52,21]: 0 Likes
+                - generic [ref=f14e401] [box=731,2605,122,16]:
+                  - paragraph [ref=f14e402] [cursor=pointer] [box=731,2605,68,16]: 0 Comments
+                  - text: ‚
+                  - paragraph [ref=f14e403] [box=806,2605,47,16]: 0 Shares
+          - generic [ref=f14e405] [box=308,2656,561,315]:
+            - generic [ref=f14e406] [box=324,2672,529,54]:
+              - generic [ref=f14e407] [box=324,2672,529,45]:
+                - generic [ref=f14e408] [box=324,2672,185,45]:
+                  - img "profile picture" [ref=f14e410] [box=324,2672,45,45]
+                  - generic [ref=f14e411] [box=385,2678,124,32]:
+                    - paragraph [ref=f14e412] [box=385,2678,124,16]: Sania Shaheen
+                    - paragraph [ref=f14e413] [box=385,2694,124,16]: 2020-08-10 09:08 AM
+                - listitem [ref=f14e415] [box=817,2676,36,36]:
+                  - button "" [ref=f14e416] [cursor=pointer] [box=817,2676,36,36]
+              - separator [ref=f14e418] [box=324,2725,529,1]
+            - generic [ref=f14e420] [box=324,2733,529,165]:
+              - paragraph [ref=f14e421] [box=324,2733,529,144]: "World Championship: What makes the perfect snooker player? Mark Selby: Robertson has one of the best techniques in the game. It is very, very straight and he fully commits to every single shot he plays. John Higgins: Every shot is repetitive. He always keeps the same technique and cues through the ball bang straight. Barry Hawkins: Robertson is textbook with his grip and has a ramrod solid cue action, delivering it in a straight line. Honourable mentions: Shaun Murphy, Ding Junhui, Jack Lisowski."
+              - paragraph [ref=f14e422] [cursor=pointer] [box=324,2877,529,21]: Read More
+            - generic [ref=f14e423] [box=324,2899,529,56]:
+              - generic [ref=f14e424] [box=324,2915,118,40]:
+                - img [ref=f14e426] [cursor=pointer] [box=324,2915,36,36]
+                - button "" [ref=f14e429] [cursor=pointer] [box=365,2917,36,36]
+                - button "" [ref=f14e431] [cursor=pointer] [box=406,2917,36,36]
+              - generic [ref=f14e433] [box=731,2915,122,37]:
+                - generic [ref=f14e434] [box=731,2915,122,21]:
+                  - generic [ref=f14e435] [box=788,2918,16,15]: 
+                  - paragraph [ref=f14e436] [cursor=pointer] [box=809,2915,44,21]: 1 Like
+                - generic [ref=f14e437] [box=731,2936,122,16]:
+                  - paragraph [ref=f14e438] [cursor=pointer] [box=731,2936,68,16]: 0 Comments
+                  - text: ‚
+                  - paragraph [ref=f14e439] [box=806,2936,47,16]: 0 Shares
+          - generic [ref=f14e441] [box=308,2987,561,545]:
+            - generic [ref=f14e442] [box=324,3003,529,54]:
+              - generic [ref=f14e443] [box=324,3003,529,45]:
+                - generic [ref=f14e444] [box=324,3003,194,45]:
+                  - img "profile picture" [ref=f14e446] [box=324,3003,45,45]
+                  - generic [ref=f14e447] [box=385,3009,133,32]:
+                    - paragraph [ref=f14e448] [box=385,3009,133,16]: Rebecca Harmony
+                    - paragraph [ref=f14e449] [box=385,3025,133,16]: 2020-08-10 09:04 AM
+                - listitem [ref=f14e451] [box=817,3007,36,36]:
+                  - button "" [ref=f14e452] [cursor=pointer] [box=817,3007,36,36]
+              - separator [ref=f14e454] [box=324,3056,529,1]
+            - generic [ref=f14e456] [box=324,3064,529,396]:
+              - paragraph [ref=f14e457] [box=324,3064,529,21]: Throwback Thursdays!!
+              - generic [ref=f14e460] [cursor=pointer] [box=324,3104,529,356]
+            - generic [ref=f14e462] [box=324,3460,529,56]:
+              - generic [ref=f14e463] [box=324,3476,118,40]:
+                - img [ref=f14e465] [cursor=pointer] [box=324,3476,36,36]
+                - button "" [ref=f14e490] [cursor=pointer] [box=365,3478,36,36]
+                - button "" [ref=f14e492] [cursor=pointer] [box=406,3478,36,36]
+              - generic [ref=f14e494] [box=731,3476,122,37]:
+                - generic [ref=f14e495] [box=731,3476,122,21]:
+                  - generic [ref=f14e496] [box=780,3479,16,15]: 
+                  - paragraph [ref=f14e497] [box=801,3476,52,21]: 0 Likes
+                - generic [ref=f14e498] [box=731,3497,122,16]:
+                  - paragraph [ref=f14e499] [cursor=pointer] [box=731,3497,68,16]: 0 Comments
+                  - text: ‚
+                  - paragraph [ref=f14e500] [box=806,3497,47,16]: 0 Shares
+          - generic [ref=f14e502] [box=308,3548,561,256]:
+            - generic [ref=f14e503] [box=324,3564,529,54]:
+              - generic [ref=f14e504] [box=324,3564,529,45]:
+                - generic [ref=f14e505] [box=324,3564,185,45]:
+                  - img "profile picture" [ref=f14e507] [box=324,3564,45,45]
+                  - generic [ref=f14e508] [box=385,3570,124,32]:
+                    - paragraph [ref=f14e509] [box=385,3570,124,16]: Russel Hamilton
+                    - paragraph [ref=f14e510] [box=385,3586,124,16]: 2020-08-10 09:03 AM
+                - listitem [ref=f14e512] [box=817,3568,36,36]:
+                  - button "" [ref=f14e513] [cursor=pointer] [box=817,3568,36,36]
+              - separator [ref=f14e515] [box=324,3617,529,1]
+            - paragraph [ref=f14e518] [box=324,3626,529,107]: Live SIMPLY Dream BIG Be GREATFULL Give LOVE Laugh LOT.......
+            - generic [ref=f14e519] [box=324,3732,529,56]:
+              - generic [ref=f14e520] [box=324,3748,118,40]:
+                - img [ref=f14e522] [cursor=pointer] [box=324,3748,36,36]
+                - button "" [ref=f14e547] [cursor=pointer] [box=365,3750,36,36]
+                - button "" [ref=f14e549] [cursor=pointer] [box=406,3750,36,36]
+              - generic [ref=f14e551] [box=731,3748,122,37]:
+                - generic [ref=f14e552] [box=731,3748,122,21]:
+                  - generic [ref=f14e553] [box=780,3751,16,15]: 
+                  - paragraph [ref=f14e554] [cursor=pointer] [box=801,3748,52,21]: 2 Likes
+                - generic [ref=f14e555] [box=731,3770,122,16]:
+                  - paragraph [ref=f14e556] [cursor=pointer] [box=731,3770,68,16]: 0 Comments
+                  - text: ‚
+                  - paragraph [ref=f14e557] [box=806,3770,47,16]: 0 Shares
+      - generic [ref=f14e559] [box=895,144,325,215]:
+        - paragraph [ref=f14e560] [box=895,144,325,21]: Upcoming Anniversaries
+        - generic [ref=f14e562] [box=895,165,325,194]:
+          - img "No Content" [ref=f14e563] [box=984,181,146,141]
+          - paragraph [ref=f14e564] [box=960,338,195,21]: No Records Found
+    - generic [ref=f14e565] [box=256,3852,1014,53]:
+      - paragraph [ref=f14e566] [box=304,3852,918,17]: OrangeHRM OS 5.9.1
+      - paragraph [ref=f14e567] [box=304,3870,918,17]:
+        - text: © 2005 - 2026
+        - link "OrangeHRM, Inc" [ref=f14e568] [cursor=pointer] [box=704,3870,95,17]:
+          - /url: http://www.orangehrm.com/
+        - text: . All rights reserved.

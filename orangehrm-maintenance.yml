@@ -1,0 +1,24 @@
+- generic [ref=f12e3] [box=378,0,514,752]:
+  - generic [ref=f12e5] [box=435,181,400,321]:
+    - heading "Administrator Access" [level=6] [ref=f12e6] [box=435,181,400,29]
+    - generic [ref=f12e7] [box=435,228,400,55]: You have requested to access a critical Administrator function in OrangeHRM and are required to validate your credentials below
+    - generic [ref=f12e10] [box=435,283,400,70]:
+      - generic [ref=f12e11] [box=435,283,400,19]:
+        - generic [ref=f12e12] [box=435,283,16,19]: 
+        - generic [ref=f12e13] [box=455,286,55,16]: Username
+      - textbox [disabled] [ref=f12e15] [box=435,308,400,45]: Admin
+    - generic [ref=f12e17] [box=435,369,400,70]:
+      - generic [ref=f12e18] [box=435,369,400,19]:
+        - generic [ref=f12e19] [box=435,369,16,19]: 
+        - generic [ref=f12e20] [box=455,372,54,16]: Password
+      - textbox [active] [ref=f12e22] [box=435,394,400,45]
+    - generic [ref=f12e23] [box=435,455,400,47]:
+      - button "Cancel" [ref=f12e24] [cursor=pointer] [box=435,455,197,47]
+      - button "Confirm" [ref=f12e25] [cursor=pointer] [box=640,455,195,47]
+  - generic [ref=f12e26] [box=486,553,299,35]:
+    - paragraph [ref=f12e27] [box=486,553,299,17]: OrangeHRM OS 5.9.1
+    - paragraph [ref=f12e28] [box=486,571,299,17]:
+      - text: © 2005 - 2026
+      - link "OrangeHRM, Inc" [ref=f12e29] [cursor=pointer] [box=576,571,95,17]:
+        - /url: http://www.orangehrm.com/
+      - text: . All rights reserved.

@@ -1,0 +1,232 @@
+- generic [ref=f9e3] [box=0,100,1270,1275]:
+  - generic [box=0,100,1270,0]:
+    - complementary [ref=f9e4] [box=0,0,256,720]:
+      - navigation "Sidepanel" [ref=f9e5] [box=0,0,256,720]:
+        - generic [ref=f9e6] [box=0,0,256,103]:
+          - link [ref=f9e7] [cursor=pointer] [box=0,0,256,103]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=f9e9] [box=16,24,182,50]
+          - text: 
+        - generic [ref=f9e10] [box=0,103,256,617]:
+          - generic [ref=f9e11] [box=0,103,256,54]:
+            - generic [ref=f9e12] [box=0,103,286,44]:
+              - textbox "Search" [ref=f9e15] [box=46,118,176,20]
+              - button "" [ref=f9e16] [cursor=pointer] [box=243,110,25,25]
+            - separator [ref=f9e18] [box=16,151,214,1]
+          - list [ref=f9e19] [box=0,157,256,456]:
+            - listitem [ref=f9e20] [box=0,157,246,38]:
+              - link "Admin" [ref=f9e21] [cursor=pointer] [box=0,157,246,38]:
+                - /url: /web/index.php/admin/viewAdminModule
+            - listitem [ref=f9e25] [box=0,195,246,38]:
+              - link "PIM" [ref=f9e26] [cursor=pointer] [box=0,195,246,38]:
+                - /url: /web/index.php/pim/viewPimModule
+            - listitem [ref=f9e41] [box=0,233,246,38]:
+              - link "Leave" [ref=f9e42] [cursor=pointer] [box=0,233,246,38]:
+                - /url: /web/index.php/leave/viewLeaveModule
+            - listitem [ref=f9e46] [box=0,271,246,38]:
+              - link "Time" [ref=f9e47] [cursor=pointer] [box=0,271,246,38]:
+                - /url: /web/index.php/time/viewTimeModule
+            - listitem [ref=f9e54] [box=0,309,246,38]:
+              - link "Recruitment" [ref=f9e55] [cursor=pointer] [box=0,309,246,38]:
+                - /url: /web/index.php/recruitment/viewRecruitmentModule
+            - listitem [ref=f9e62] [box=0,347,246,38]:
+              - link "My Info" [ref=f9e63] [cursor=pointer] [box=0,347,246,38]:
+                - /url: /web/index.php/pim/viewMyDetails
+            - listitem [ref=f9e70] [box=0,385,246,38]:
+              - link "Performance" [ref=f9e71] [cursor=pointer] [box=0,385,246,38]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+            - listitem [ref=f9e80] [box=0,423,246,38]:
+              - link "Dashboard" [ref=f9e81] [cursor=pointer] [box=0,423,246,38]:
+                - /url: /web/index.php/dashboard/index
+            - listitem [ref=f9e85] [box=0,461,246,38]:
+              - link "Directory" [ref=f9e86] [cursor=pointer] [box=0,461,246,38]:
+                - /url: /web/index.php/directory/viewDirectory
+            - listitem [ref=f9e90] [box=0,499,246,38]:
+              - link "Maintenance" [ref=f9e91] [cursor=pointer] [box=0,499,246,38]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+            - listitem [ref=f9e96] [box=0,537,246,38]:
+              - link "Claim" [ref=f9e97] [cursor=pointer] [box=0,537,246,38]:
+                - /url: /web/index.php/claim/viewClaimModule
+            - listitem [ref=f9e105] [box=0,575,246,38]:
+              - link "Buzz" [ref=f9e106] [cursor=pointer] [box=0,575,246,38]:
+                - /url: /web/index.php/buzz/viewBuzz
+    - banner [ref=f9e110] [box=0,0,1270,100]:
+      - generic [ref=f9e111] [box=0,0,1270,66]:
+        - generic [ref=f9e112] [box=304,8,580,50]:
+          - text: 
+          - heading "PIM" [level=6] [ref=f9e114] [box=304,24,25,19]
+        - link [ref=f9e116] [box=909,11,116,47]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=f9e117] [cursor=pointer] [box=909,11,116,47]
+        - list [ref=f9e123] [box=1000,6,222,54]:
+          - listitem [ref=f9e124] [box=1040,6,182,54]:
+            - generic [ref=f9e125] [cursor=pointer] [box=1040,6,182,54]:
+              - img "profile picture" [ref=f9e126] [box=1040,6,53,54]
+              - paragraph [ref=f9e127] [box=1101,25,91,16]: zzprobe zzprobe
+              - generic [ref=f9e128] [box=1192,25,18,16]: 
+      - navigation "Topbar Menu" [ref=f9e130] [box=304,74,918,36]:
+        - list [ref=f9e131] [box=304,74,918,36]:
+          - button "" [ref=f9e133] [cursor=pointer] [box=1186,74,36,36]
+  - generic [ref=f9e135] [box=256,100,1014,1275]:
+    - generic [ref=f9e139] [box=304,156,918,1110]:
+      - generic [ref=f9e140] [box=304,156,220,1110]:
+        - generic [ref=f9e141] [box=320,172,188,184]:
+          - heading "zzprobe zzprobe" [level=6] [ref=f9e143] [box=339,172,150,26]
+          - img "profile picture" [ref=f9e146] [cursor=pointer] [box=362,225,104,104]
+        - tablist [ref=f9e147] [box=320,356,188,390]:
+          - tab [ref=f9e148] [box=320,356,188,39]:
+            - link "Personal Details" [ref=f9e149] [cursor=pointer] [box=320,356,188,35]:
+              - /url: ""
+          - tab [ref=f9e150] [box=320,395,188,39]:
+            - link "Contact Details" [ref=f9e151] [cursor=pointer] [box=320,395,188,35]:
+              - /url: /web/index.php/pim/contactDetails/empNumber/7
+          - tab [ref=f9e152] [box=320,434,188,39]:
+            - link "Emergency Contacts" [ref=f9e153] [cursor=pointer] [box=320,434,188,35]:
+              - /url: /web/index.php/pim/viewEmergencyContacts/empNumber/7
+          - tab [ref=f9e154] [box=320,473,188,39]:
+            - link "Dependents" [ref=f9e155] [cursor=pointer] [box=320,473,188,35]:
+              - /url: /web/index.php/pim/viewDependents/empNumber/7
+          - tab [ref=f9e156] [box=320,512,188,39]:
+            - link "Immigration" [ref=f9e157] [cursor=pointer] [box=320,512,188,35]:
+              - /url: /web/index.php/pim/viewImmigration/empNumber/7
+          - tab [ref=f9e158] [box=320,551,188,39]:
+            - link "Job" [ref=f9e159] [cursor=pointer] [box=320,551,188,35]:
+              - /url: /web/index.php/pim/viewJobDetails/empNumber/7
+          - tab [ref=f9e160] [box=320,590,188,39]:
+            - link "Salary" [ref=f9e161] [cursor=pointer] [box=320,590,188,35]:
+              - /url: /web/index.php/pim/viewSalaryList/empNumber/7
+          - tab [ref=f9e162] [box=320,629,188,39]:
+            - link "Report-to" [ref=f9e163] [cursor=pointer] [box=320,629,188,35]:
+              - /url: /web/index.php/pim/viewReportToDetails/empNumber/7
+          - tab [ref=f9e164] [box=320,668,188,39]:
+            - link "Qualifications" [ref=f9e165] [cursor=pointer] [box=320,668,188,35]:
+              - /url: /web/index.php/pim/viewQualifications/empNumber/7
+          - tab [ref=f9e166] [box=320,707,188,39]:
+            - link "Memberships" [ref=f9e167] [cursor=pointer] [box=320,707,188,35]:
+              - /url: /web/index.php/pim/viewMemberships/empNumber/7
+      - generic [ref=f9e168] [box=524,156,698,1110]:
+        - generic [ref=f9e169] [box=525,156,697,591]:
+          - heading "Personal Details" [level=6] [ref=f9e170] [box=550,181,647,21]
+          - separator [ref=f9e171] [box=550,210,647,1]
+          - generic [ref=f9e172] [box=550,219,647,503]:
+            - generic [ref=f9e179] [box=552,219,643,90]:
+              - generic [ref=f9e180] [box=552,219,643,16]: Employee Full Name*
+              - generic [ref=f9e182] [box=552,241,643,67]:
+                - textbox "First Name" [ref=f9e185] [box=552,248,214,45]
+                - textbox "Middle Name" [ref=f9e188] [box=766,248,214,45]
+                - textbox "Last Name" [ref=f9e191] [box=981,248,214,45]
+            - separator [ref=f9e192] [box=550,317,647,1]
+            - generic [ref=f9e193] [box=550,325,647,167]:
+              - generic [ref=f9e194] [box=540,325,667,83]:
+                - generic [ref=f9e196] [box=552,325,198,67]:
+                  - generic [ref=f9e197] [box=552,325,198,16]: Employee Id
+                  - textbox [ref=f9e200] [box=552,348,198,45]
+                - generic [ref=f9e202] [box=774,325,198,67]:
+                  - generic [ref=f9e203] [box=774,325,198,16]: Other Id
+                  - textbox [ref=f9e206] [box=774,348,198,45]
+              - generic [ref=f9e207] [box=540,409,667,83]:
+                - generic [ref=f9e209] [box=552,409,198,67]:
+                  - generic [ref=f9e210] [box=552,409,198,16]: Driver's License Number
+                  - textbox [ref=f9e213] [box=552,431,198,45]
+                - generic [ref=f9e215] [box=774,409,198,67]:
+                  - generic [ref=f9e216] [box=774,409,198,16]: License Expiry Date
+                  - generic [ref=f9e220] [box=774,431,198,45]:
+                    - textbox "yyyy-dd-mm" [ref=f9e221] [box=774,431,198,45]
+                    - generic [ref=f9e222] [cursor=pointer] [box=934,436,35,35]: 
+            - separator [ref=f9e223] [box=550,500,647,1]
+            - generic [ref=f9e224] [box=550,509,647,167]:
+              - generic [ref=f9e225] [box=540,509,667,83]:
+                - generic [ref=f9e227] [box=552,509,198,67]:
+                  - generic [ref=f9e228] [box=552,509,198,16]: Nationality
+                  - generic [ref=f9e232] [cursor=pointer] [box=552,531,198,45]:
+                    - generic [ref=f9e233] [box=552,545,158,18]: "-- Select --"
+                    - generic [ref=f9e234] [box=710,536,39,35]: 
+                - generic [ref=f9e237] [box=774,509,198,67]:
+                  - generic [ref=f9e238] [box=774,509,198,16]: Marital Status
+                  - generic [ref=f9e242] [cursor=pointer] [box=774,531,198,45]:
+                    - generic [ref=f9e243] [box=775,545,158,18]: "-- Select --"
+                    - generic [ref=f9e244] [box=933,536,39,35]: 
+              - generic [ref=f9e246] [box=540,592,667,83]:
+                - generic [ref=f9e248] [box=552,592,198,67]:
+                  - generic [ref=f9e249] [box=552,592,198,16]: Date of Birth
+                  - generic [ref=f9e253] [box=552,615,198,45]:
+                    - textbox "yyyy-dd-mm" [ref=f9e254] [box=552,615,198,45]
+                    - generic [ref=f9e255] [cursor=pointer] [box=711,620,35,35]: 
+                - generic [ref=f9e257] [box=774,592,198,70]:
+                  - generic [ref=f9e258] [box=774,592,198,16]: Gender
+                  - generic [ref=f9e260] [box=774,615,198,48]:
+                    - generic [ref=f9e264] [cursor=pointer] [box=774,621,65,25]:
+                      - radio "Male" [ref=f9e265] [box=787,628,13,13]
+                      - text: Male
+                    - generic [ref=f9e270] [cursor=pointer] [box=873,621,78,25]:
+                      - radio "Female" [ref=f9e271] [box=886,628,13,13]
+                      - text: Female
+            - separator [ref=f9e273] [box=550,684,647,1]
+            - generic [ref=f9e274] [box=550,692,647,30]:
+              - paragraph [ref=f9e275] [box=550,692,58,30]: "* Required"
+              - button "Save" [ref=f9e276] [cursor=pointer] [box=1097,692,100,30]
+        - generic [ref=f9e277] [box=525,755,697,227]:
+          - separator [ref=f9e278] [box=525,755,697,1]
+          - generic [ref=f9e279] [box=525,764,697,218]:
+            - heading "Custom Fields" [level=6] [ref=f9e280] [box=550,789,647,21]
+            - separator [ref=f9e281] [box=550,818,647,1]
+            - generic [ref=f9e282] [box=550,827,647,130]:
+              - generic [ref=f9e284] [box=540,827,667,83]:
+                - generic [ref=f9e286] [box=552,827,198,67]:
+                  - generic [ref=f9e287] [box=552,827,198,16]: Blood Type
+                  - generic [ref=f9e291] [cursor=pointer] [box=552,849,198,45]:
+                    - generic [ref=f9e292] [box=552,863,158,18]: A+
+                    - generic [ref=f9e293] [box=710,854,39,35]: 
+                - generic [ref=f9e296] [box=774,827,198,67]:
+                  - generic [ref=f9e297] [box=774,827,198,16]: Test_Field
+                  - textbox [ref=f9e300] [box=774,849,198,45]: "445"
+              - separator [ref=f9e301] [box=550,918,647,1]
+              - button "Save" [ref=f9e303] [cursor=pointer] [box=1097,927,100,30]
+        - generic [ref=f9e304] [box=525,982,697,284]:
+          - separator [ref=f9e305] [box=525,982,697,1]
+          - generic [ref=f9e307] [box=550,1008,647,31]:
+            - heading "Attachments" [level=6] [ref=f9e308] [box=550,1013,96,21]
+            - button " Add" [ref=f9e309] [cursor=pointer] [box=662,1008,109,31]:
+              - generic [ref=f9e310] [box=694,1014,14,19]: 
+              - text: Add
+          - generic [ref=f9e311] [box=525,1064,697,72]:
+            - separator [ref=f9e312] [box=550,1064,647,1]
+            - generic [ref=f9e313] [box=525,1064,697,71]: (1) Record Found
+          - table [ref=f9e316] [box=533,1144,681,114]:
+            - rowgroup [ref=f9e317] [box=533,1144,681,27]:
+              - row " File Name Description Size Type Date Added Added By Actions" [ref=f9e318] [box=533,1144,681,27]:
+                - columnheader "" [ref=f9e319] [box=550,1144,33,27]:
+                  - generic [ref=f9e321] [cursor=pointer] [box=555,1149,23,17]:
+                    - checkbox "" [ref=f9e322] [box=559,1152,13,13]
+                    - generic [ref=f9e323] [box=555,1149,17,17]: 
+                - columnheader "File Name" [ref=f9e325] [box=583,1144,89,26]
+                - columnheader "Description" [ref=f9e326] [box=672,1144,89,26]
+                - columnheader "Size" [ref=f9e327] [box=762,1144,89,26]
+                - columnheader "Type" [ref=f9e328] [box=851,1144,89,26]
+                - columnheader "Date Added" [ref=f9e329] [box=941,1144,89,26]
+                - columnheader "Added By" [ref=f9e330] [box=1030,1144,89,26]
+                - columnheader "Actions" [ref=f9e331] [box=1120,1144,89,26]
+            - rowgroup [ref=f9e332] [box=533,1171,681,87]:
+              - row " test.png test 53.16 kB image/png 2024-06-02 Admin   " [ref=f9e334] [box=533,1171,681,87]:
+                - cell "" [ref=f9e335] [box=550,1201,33,27]:
+                  - generic [ref=f9e338] [cursor=pointer] [box=555,1206,23,17]:
+                    - checkbox "" [ref=f9e339] [box=559,1209,13,13]
+                    - generic [ref=f9e340] [box=555,1206,17,17]: 
+                - cell "test.png" [ref=f9e342] [box=583,1202,89,26]
+                - cell "test" [ref=f9e344] [box=672,1202,89,26]
+                - cell "53.16 kB" [ref=f9e346] [box=762,1202,89,26]
+                - cell "image/png" [ref=f9e348] [box=851,1202,89,26]
+                - cell "2024-06-02" [ref=f9e350] [box=941,1202,89,26]
+                - cell "Admin" [ref=f9e352] [box=1030,1202,89,26]
+                - cell "  " [ref=f9e354] [box=1120,1171,89,87]:
+                  - generic [ref=f9e355] [box=1125,1176,79,77]:
+                    - button "" [ref=f9e356] [cursor=pointer] [box=1125,1176,36,36]
+                    - button "" [ref=f9e358] [cursor=pointer] [box=1166,1176,36,36]
+                    - button "" [ref=f9e360] [cursor=pointer] [box=1125,1217,36,36]
+    - generic [ref=f9e362] [box=256,1322,1014,53]:
+      - paragraph [ref=f9e363] [box=304,1322,918,17]: OrangeHRM OS 5.9.1
+      - paragraph [ref=f9e364] [box=304,1339,918,17]:
+        - text: © 2005 - 2026
+        - link "OrangeHRM, Inc" [ref=f9e365] [cursor=pointer] [box=704,1339,95,17]:
+          - /url: http://www.orangehrm.com/
+        - text: . All rights reserved.

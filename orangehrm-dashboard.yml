@@ -1,0 +1,226 @@
+- generic [ref=f1e3] [box=0,100,1270,1701]:
+  - generic [box=0,100,1270,0]:
+    - complementary [ref=f1e4] [box=0,0,256,720]:
+      - navigation "Sidepanel" [ref=f1e5] [box=0,0,256,720]:
+        - generic [ref=f1e6] [box=0,0,256,103]:
+          - link [ref=f1e7] [cursor=pointer] [box=0,0,256,103]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=f1e9] [box=16,24,182,50]
+          - text: 
+        - generic [ref=f1e10] [box=0,103,256,617]:
+          - generic [ref=f1e11] [box=0,103,256,54]:
+            - generic [ref=f1e12] [box=0,103,286,44]:
+              - textbox "Search" [ref=f1e15] [box=46,118,176,20]
+              - button "" [ref=f1e16] [cursor=pointer] [box=243,110,25,25]
+            - separator [ref=f1e18] [box=16,151,214,1]
+          - list [ref=f1e19] [box=0,157,256,456]:
+            - listitem [ref=f1e20] [box=0,157,246,38]:
+              - link "Admin" [ref=f1e21] [cursor=pointer] [box=0,157,246,38]:
+                - /url: /web/index.php/admin/viewAdminModule
+            - listitem [ref=f1e25] [box=0,195,246,38]:
+              - link "PIM" [ref=f1e26] [cursor=pointer] [box=0,195,246,38]:
+                - /url: /web/index.php/pim/viewPimModule
+            - listitem [ref=f1e41] [box=0,233,246,38]:
+              - link "Leave" [ref=f1e42] [cursor=pointer] [box=0,233,246,38]:
+                - /url: /web/index.php/leave/viewLeaveModule
+            - listitem [ref=f1e46] [box=0,271,246,38]:
+              - link "Time" [ref=f1e47] [cursor=pointer] [box=0,271,246,38]:
+                - /url: /web/index.php/time/viewTimeModule
+            - listitem [ref=f1e54] [box=0,309,246,38]:
+              - link "Recruitment" [ref=f1e55] [cursor=pointer] [box=0,309,246,38]:
+                - /url: /web/index.php/recruitment/viewRecruitmentModule
+            - listitem [ref=f1e62] [box=0,347,246,38]:
+              - link "My Info" [ref=f1e63] [cursor=pointer] [box=0,347,246,38]:
+                - /url: /web/index.php/pim/viewMyDetails
+            - listitem [ref=f1e70] [box=0,385,246,38]:
+              - link "Performance" [ref=f1e71] [cursor=pointer] [box=0,385,246,38]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+            - listitem [ref=f1e80] [box=0,423,246,38]:
+              - link "Dashboard" [ref=f1e81] [cursor=pointer] [box=0,423,246,38]:
+                - /url: ""
+            - listitem [ref=f1e85] [box=0,461,246,38]:
+              - link "Directory" [ref=f1e86] [cursor=pointer] [box=0,461,246,38]:
+                - /url: /web/index.php/directory/viewDirectory
+            - listitem [ref=f1e90] [box=0,499,246,38]:
+              - link "Maintenance" [ref=f1e91] [cursor=pointer] [box=0,499,246,38]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+            - listitem [ref=f1e96] [box=0,537,246,38]:
+              - link "Claim" [ref=f1e97] [cursor=pointer] [box=0,537,246,38]:
+                - /url: /web/index.php/claim/viewClaimModule
+            - listitem [ref=f1e105] [box=0,575,246,38]:
+              - link "Buzz" [ref=f1e106] [cursor=pointer] [box=0,575,246,38]:
+                - /url: /web/index.php/buzz/viewBuzz
+    - banner [ref=f1e110] [box=0,0,1270,100]:
+      - generic [ref=f1e111] [box=0,0,1270,66]:
+        - generic [ref=f1e112] [box=304,8,580,50]:
+          - text: 
+          - heading "Dashboard" [level=6] [ref=f1e114] [box=304,24,70,19]
+        - link [ref=f1e116] [box=909,11,116,47]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=f1e117] [cursor=pointer] [box=909,11,116,47]
+        - list [ref=f1e123] [box=1000,6,222,54]:
+          - listitem [ref=f1e124] [box=1040,6,182,54]:
+            - generic [ref=f1e125] [cursor=pointer] [box=1040,6,182,54]:
+              - img "profile picture" [ref=f1e126] [box=1040,6,53,54]
+              - paragraph [ref=f1e127] [box=1101,25,91,16]: zzprobe zzprobe
+              - generic [ref=f1e128] [box=1192,25,18,16]: 
+      - navigation "Topbar Menu" [ref=f1e130] [box=304,74,918,36]:
+        - list [ref=f1e131] [box=304,74,918,36]:
+          - button "" [ref=f1e133] [cursor=pointer] [box=1186,74,36,36]
+  - generic [ref=f1e135] [box=256,100,1014,1701]:
+    - generic [ref=f1e137] [box=304,132,918,1584]:
+      - generic [ref=f1e139] [box=359,132,350,380]:
+        - generic [ref=f1e141] [box=371,144,110,19]:
+          - generic [ref=f1e142] [box=371,146,14,15]: 
+          - paragraph [ref=f1e143] [box=393,144,88,19]: Time at Work
+        - separator [ref=f1e144] [box=371,171,326,1]
+        - generic [ref=f1e146] [box=371,179,326,127]:
+          - generic [ref=f1e147] [box=371,179,326,40]:
+            - img "profile picture" [ref=f1e149] [box=371,179,40,40]
+            - generic [ref=f1e150] [box=427,185,179,29]:
+              - paragraph [ref=f1e151] [box=427,185,179,16]: Punched In
+              - paragraph [ref=f1e152] [box=427,201,179,13]: "Punched In: Today at 03:15 PM (GMT 3)"
+          - generic [ref=f1e153] [box=371,229,326,27]:
+            - generic [ref=f1e154] [box=495,235,78,16]: 0h 16m Today
+            - button "" [ref=f1e155] [cursor=pointer] [box=661,225,36,36]
+          - separator [ref=f1e157] [box=371,273,326,1]
+          - generic [ref=f1e158] [box=371,279,326,27]:
+            - generic [ref=f1e159] [box=371,279,70,27]:
+              - paragraph [ref=f1e160] [box=371,279,70,13]: This Week
+              - paragraph [ref=f1e161] [box=371,293,70,13]: Dec 28 - Jan 03
+            - generic [ref=f1e162] [box=636,279,60,26]:
+              - generic [ref=f1e163] [box=642,285,15,15]: 
+              - paragraph [ref=f1e164] [box=662,285,29,15]: 0h 0m
+      - generic [ref=f1e168] [box=818,132,350,380]:
+        - generic [ref=f1e170] [box=830,144,94,19]:
+          - generic [ref=f1e171] [box=830,146,14,15]: 
+          - paragraph [ref=f1e172] [box=852,144,72,19]: My Actions
+        - separator [ref=f1e173] [box=830,171,326,1]
+        - generic [ref=f1e175] [box=830,187,326,80]:
+          - generic [ref=f1e176] [box=830,187,326,36]:
+            - button [ref=f1e177] [cursor=pointer] [box=830,187,36,36]
+            - paragraph [ref=f1e183] [cursor=pointer] [box=874,197,129,16]: (1) Pending Self Review
+          - generic [ref=f1e184] [box=830,231,326,36]:
+            - button [ref=f1e185] [cursor=pointer] [box=830,231,36,36]
+            - paragraph [ref=f1e194] [cursor=pointer] [box=874,241,140,16]: (1) Candidate to Interview
+      - generic [ref=f1e196] [box=359,528,350,380]:
+        - generic [ref=f1e198] [box=371,540,109,19]:
+          - generic [ref=f1e199] [box=371,542,14,15]: 
+          - paragraph [ref=f1e200] [box=393,540,87,19]: Quick Launch
+        - separator [ref=f1e201] [box=371,567,326,1]
+        - generic [ref=f1e203] [box=371,575,326,180]:
+          - generic [ref=f1e204] [box=371,575,109,77]:
+            - button "Assign Leave" [ref=f1e205] [cursor=pointer] [box=395,575,60,60]
+            - generic "Assign Leave" [ref=f1e208] [box=387,639,75,13]:
+              - paragraph [ref=f1e209] [box=387,639,75,13]: Assign Leave
+          - generic [ref=f1e210] [box=479,575,109,77]:
+            - button "Leave List" [ref=f1e211] [cursor=pointer] [box=504,575,60,60]
+            - generic "Leave List" [ref=f1e218] [box=496,639,75,13]:
+              - paragraph [ref=f1e219] [box=496,639,75,13]: Leave List
+          - generic [ref=f1e220] [box=588,575,109,77]:
+            - button "Timesheets" [ref=f1e221] [cursor=pointer] [box=612,575,60,60]
+            - generic "Timesheets" [ref=f1e227] [box=605,639,75,13]:
+              - paragraph [ref=f1e228] [box=605,639,75,13]: Timesheets
+          - generic [ref=f1e229] [box=371,665,109,77]:
+            - button "Apply Leave" [ref=f1e230] [cursor=pointer] [box=395,665,60,60]
+            - generic "Apply Leave" [ref=f1e233] [box=387,729,75,13]:
+              - paragraph [ref=f1e234] [box=387,729,75,13]: Apply Leave
+          - generic [ref=f1e235] [box=479,665,109,77]:
+            - button "My Leave" [ref=f1e236] [cursor=pointer] [box=504,665,60,60]
+            - generic "My Leave" [ref=f1e241] [box=496,729,75,13]:
+              - paragraph [ref=f1e242] [box=496,729,75,13]: My Leave
+          - generic [ref=f1e243] [box=588,665,109,77]:
+            - button "My Timesheet" [ref=f1e244] [cursor=pointer] [box=612,665,60,60]
+            - generic "My Timesheet" [ref=f1e247] [box=605,729,75,13]:
+              - paragraph [ref=f1e248] [box=605,729,75,13]: My Timesheet
+      - generic [ref=f1e250] [box=818,528,350,380]:
+        - generic [ref=f1e252] [box=830,540,137,19]:
+          - generic [ref=f1e253] [box=830,542,14,15]: 
+          - paragraph [ref=f1e254] [box=852,540,115,19]: Buzz Latest Posts
+        - separator [ref=f1e255] [box=830,567,326,1]
+        - generic [ref=f1e257] [box=830,575,311,973]:
+          - generic [ref=f1e258] [box=830,575,311,111]:
+            - generic [ref=f1e259] [cursor=pointer] [box=838,584,294,35]:
+              - img "profile picture" [ref=f1e261] [box=838,584,35,35]
+              - generic [ref=f1e262] [box=883,589,103,25]:
+                - paragraph [ref=f1e263] [box=883,589,103,12]: zzprobe zzprobe
+                - paragraph [ref=f1e264] [box=883,601,103,13]: 2026-29-12 05:56 PM
+            - separator [ref=f1e265] [box=838,627,294,1]
+            - paragraph [ref=f1e266] [box=838,636,294,16]: Helio OH-18 photo post my8okj1ct5n5
+          - generic [ref=f1e267] [box=830,696,311,205]:
+            - generic [ref=f1e268] [cursor=pointer] [box=838,705,294,35]:
+              - img "profile picture" [ref=f1e270] [box=838,705,35,35]
+              - generic [ref=f1e271] [box=883,710,104,25]:
+                - paragraph [ref=f1e272] [box=883,710,104,12]: zzprobe zzprobe
+                - paragraph [ref=f1e273] [box=883,722,104,13]: 2020-08-10 09:08 AM
+            - separator [ref=f1e274] [box=838,748,294,1]
+            - paragraph [ref=f1e275] [box=838,757,294,128]: "Hi All; Linda has been blessed with a baby boy! Linda: With love, we welcome your dear new baby to this world. Congratulations!"
+          - generic [ref=f1e276] [box=830,911,311,349]:
+            - generic [ref=f1e277] [cursor=pointer] [box=838,920,294,35]:
+              - img "profile picture" [ref=f1e279] [box=838,920,35,35]
+              - generic [ref=f1e280] [box=883,925,104,25]:
+                - paragraph [ref=f1e281] [box=883,925,104,12]: Sania Shaheen
+                - paragraph [ref=f1e282] [box=883,937,104,13]: 2020-08-10 09:08 AM
+            - separator [ref=f1e283] [box=838,963,294,1]
+            - paragraph [ref=f1e284] [box=838,972,294,272]: "World Championship: What makes the perfect snooker player? Mark Selby: Robertson has one of the best techniques in the game. It is very, very straight and he fully commits to every single shot he plays. John Higgins: Every shot is repetitive. He always keeps the same technique and cues through the ball bang straight. Barry Hawkins: Robertson is textbook with his grip and has a ramrod solid cue action, delivering it in a straight line. Honourable mentions: Shaun Murphy, Ding Junhui, Jack Lisowski."
+          - generic [ref=f1e285] [box=830,1270,311,111]:
+            - generic [ref=f1e286] [cursor=pointer] [box=838,1279,294,35]:
+              - img "profile picture" [ref=f1e288] [box=838,1279,35,35]
+              - generic [ref=f1e289] [box=883,1284,104,25]:
+                - paragraph [ref=f1e290] [box=883,1284,104,12]: Rebecca Harmony
+                - paragraph [ref=f1e291] [box=883,1296,104,13]: 2020-08-10 09:04 AM
+            - separator [ref=f1e292] [box=838,1322,294,1]
+            - paragraph [ref=f1e293] [box=838,1331,294,16]: Throwback Thursdays!!
+          - generic [ref=f1e294] [box=830,1391,311,157]:
+            - generic [ref=f1e295] [cursor=pointer] [box=838,1400,294,35]:
+              - img "profile picture" [ref=f1e297] [box=838,1400,35,35]
+              - generic [ref=f1e298] [box=883,1405,104,25]:
+                - paragraph [ref=f1e299] [box=883,1405,104,12]: Russel Hamilton
+                - paragraph [ref=f1e300] [box=883,1417,104,13]: 2020-08-10 09:03 AM
+            - separator [ref=f1e301] [box=838,1443,294,1]
+            - paragraph [ref=f1e302] [box=838,1452,294,80]: Live SIMPLY Dream BIG Be GREATFULL Give LOVE Laugh LOT.......
+      - generic [ref=f1e304] [box=359,924,350,380]:
+        - generic [ref=f1e305] [box=371,936,326,19]:
+          - paragraph [ref=f1e310] [box=397,936,173,19]: Employees on Leave Today
+          - generic [ref=f1e311] [cursor=pointer] [box=681,936,16,19]: 
+        - separator [ref=f1e312] [box=371,963,326,1]
+        - generic [ref=f1e314] [box=371,1011,326,223]:
+          - img "No Content" [ref=f1e315] [box=436,1011,196,207]
+          - paragraph [ref=f1e316] [box=371,1221,326,13]: No Employees are on Leave Today
+      - generic [ref=f1e318] [box=818,924,350,380]:
+        - generic [ref=f1e320] [box=830,936,244,19]:
+          - generic [ref=f1e321] [box=830,938,14,15]: 
+          - paragraph [ref=f1e322] [box=852,936,222,19]: Employee Distribution by Sub Unit
+        - separator [ref=f1e323] [box=830,963,326,1]
+        - list [ref=f1e328] [box=830,1237,326,52]:
+          - listitem [ref=f1e329] [cursor=pointer] [box=844,1253,87,18]:
+            - generic "Engineering" [ref=f1e331] [box=863,1253,64,16]
+          - listitem [ref=f1e332] [cursor=pointer] [box=931,1253,108,18]:
+            - generic "Human Resources" [ref=f1e334] [box=950,1253,98,16]
+          - listitem [ref=f1e335] [cursor=pointer] [box=1039,1253,102,18]:
+            - generic "Administration" [ref=f1e337] [box=1058,1253,79,16]
+          - listitem [ref=f1e338] [cursor=pointer] [box=875,1271,102,18]:
+            - generic "Client Services" [ref=f1e340] [box=894,1271,79,16]
+          - listitem [ref=f1e341] [cursor=pointer] [box=978,1271,46,18]:
+            - generic "hola" [ref=f1e343] [box=997,1271,23,16]
+          - listitem [ref=f1e344] [cursor=pointer] [box=1023,1271,86,18]:
+            - generic "Unassigned" [ref=f1e346] [box=1042,1271,63,16]
+      - generic [ref=f1e348] [box=359,1320,350,380]:
+        - generic [ref=f1e350] [box=371,1332,243,19]:
+          - generic [ref=f1e351] [box=371,1334,14,15]: 
+          - paragraph [ref=f1e352] [box=393,1332,221,19]: Employee Distribution by Location
+        - separator [ref=f1e353] [box=371,1359,326,1]
+        - list [ref=f1e358] [box=371,1633,326,34]:
+          - listitem [ref=f1e359] [cursor=pointer] [box=395,1649,82,18]:
+            - generic "Texas R&D" [ref=f1e361] [box=414,1649,59,16]
+          - listitem [ref=f1e362] [cursor=pointer] [box=477,1649,108,18]:
+            - generic "New York Sales Office" [ref=f1e364] [box=496,1649,118,16]
+          - listitem [ref=f1e365] [cursor=pointer] [box=585,1649,86,18]:
+            - generic "Unassigned" [ref=f1e367] [box=604,1649,63,16]
+    - generic [ref=f1e368] [box=256,1748,1014,53]:
+      - paragraph [ref=f1e369] [box=304,1748,918,17]: OrangeHRM OS 5.9.1
+      - paragraph [ref=f1e370] [box=304,1765,918,17]:
+        - text: © 2005 - 2026
+        - link "OrangeHRM, Inc" [ref=f1e371] [cursor=pointer] [box=704,1765,95,17]:
+          - /url: http://www.orangehrm.com/
+        - text: . All rights reserved.

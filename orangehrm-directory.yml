@@ -1,0 +1,180 @@
+- generic [ref=f11e3] [box=0,100,1270,1070]:
+  - generic [box=0,100,1270,0]:
+    - complementary [ref=f11e4] [box=0,0,256,720]:
+      - navigation "Sidepanel" [ref=f11e5] [box=0,0,256,720]:
+        - generic [ref=f11e6] [box=0,0,256,103]:
+          - link [ref=f11e7] [cursor=pointer] [box=0,0,256,103]:
+            - /url: https://www.orangehrm.com/
+            - img "client brand banner" [ref=f11e9] [box=16,24,182,50]
+          - text: 
+        - generic [ref=f11e10] [box=0,103,256,617]:
+          - generic [ref=f11e11] [box=0,103,256,54]:
+            - generic [ref=f11e12] [box=0,103,286,44]:
+              - textbox "Search" [ref=f11e15] [box=46,118,176,20]
+              - button "" [ref=f11e16] [cursor=pointer] [box=243,110,25,25]
+            - separator [ref=f11e18] [box=16,151,214,1]
+          - list [ref=f11e19] [box=0,157,256,456]:
+            - listitem [ref=f11e20] [box=0,157,246,38]:
+              - link "Admin" [ref=f11e21] [cursor=pointer] [box=0,157,246,38]:
+                - /url: /web/index.php/admin/viewAdminModule
+            - listitem [ref=f11e25] [box=0,195,246,38]:
+              - link "PIM" [ref=f11e26] [cursor=pointer] [box=0,195,246,38]:
+                - /url: /web/index.php/pim/viewPimModule
+            - listitem [ref=f11e41] [box=0,233,246,38]:
+              - link "Leave" [ref=f11e42] [cursor=pointer] [box=0,233,246,38]:
+                - /url: /web/index.php/leave/viewLeaveModule
+            - listitem [ref=f11e46] [box=0,271,246,38]:
+              - link "Time" [ref=f11e47] [cursor=pointer] [box=0,271,246,38]:
+                - /url: /web/index.php/time/viewTimeModule
+            - listitem [ref=f11e54] [box=0,309,246,38]:
+              - link "Recruitment" [ref=f11e55] [cursor=pointer] [box=0,309,246,38]:
+                - /url: /web/index.php/recruitment/viewRecruitmentModule
+            - listitem [ref=f11e62] [box=0,347,246,38]:
+              - link "My Info" [ref=f11e63] [cursor=pointer] [box=0,347,246,38]:
+                - /url: /web/index.php/pim/viewMyDetails
+            - listitem [ref=f11e70] [box=0,385,246,38]:
+              - link "Performance" [ref=f11e71] [cursor=pointer] [box=0,385,246,38]:
+                - /url: /web/index.php/performance/viewPerformanceModule
+            - listitem [ref=f11e80] [box=0,423,246,38]:
+              - link "Dashboard" [ref=f11e81] [cursor=pointer] [box=0,423,246,38]:
+                - /url: /web/index.php/dashboard/index
+            - listitem [ref=f11e85] [box=0,461,246,38]:
+              - link "Directory" [ref=f11e86] [cursor=pointer] [box=0,461,246,38]:
+                - /url: ""
+            - listitem [ref=f11e90] [box=0,499,246,38]:
+              - link "Maintenance" [ref=f11e91] [cursor=pointer] [box=0,499,246,38]:
+                - /url: /web/index.php/maintenance/viewMaintenanceModule
+            - listitem [ref=f11e96] [box=0,537,246,38]:
+              - link "Claim" [ref=f11e97] [cursor=pointer] [box=0,537,246,38]:
+                - /url: /web/index.php/claim/viewClaimModule
+            - listitem [ref=f11e105] [box=0,575,246,38]:
+              - link "Buzz" [ref=f11e106] [cursor=pointer] [box=0,575,246,38]:
+                - /url: /web/index.php/buzz/viewBuzz
+    - banner [ref=f11e110] [box=0,0,1270,100]:
+      - generic [ref=f11e111] [box=0,0,1270,66]:
+        - generic [ref=f11e112] [box=304,8,580,50]:
+          - text: 
+          - heading "Directory" [level=6] [ref=f11e114] [box=304,24,59,19]
+        - link [ref=f11e116] [box=909,11,116,47]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+          - button "Upgrade" [ref=f11e117] [cursor=pointer] [box=909,11,116,47]
+        - list [ref=f11e123] [box=1000,6,222,54]:
+          - listitem [ref=f11e124] [box=1040,6,182,54]:
+            - generic [ref=f11e125] [cursor=pointer] [box=1040,6,182,54]:
+              - img "profile picture" [ref=f11e126] [box=1040,6,53,54]
+              - paragraph [ref=f11e127] [box=1101,25,91,16]: zzprobe zzprobe
+              - generic [ref=f11e128] [box=1192,25,18,16]: 
+      - navigation "Topbar Menu" [ref=f11e130] [box=304,74,918,36]:
+        - list [ref=f11e131] [box=304,74,918,36]:
+          - button "" [ref=f11e133] [cursor=pointer] [box=1186,74,36,36]
+  - generic [ref=f11e135] [box=256,100,1014,1070]:
+    - generic [ref=f11e137] [box=304,132,918,953]:
+      - generic [ref=f11e138] [box=304,156,918,238]:
+        - generic [ref=f11e139] [box=329,181,868,24]:
+          - heading "Directory" [level=5] [ref=f11e141] [box=329,184,62,19]
+          - button "" [ref=f11e144] [cursor=pointer] [box=1168,181,24,24]
+        - separator [ref=f11e146] [box=329,213,868,1]
+        - generic [ref=f11e148] [box=329,222,868,147]:
+          - generic [ref=f11e150] [box=319,222,888,99]:
+            - generic [ref=f11e152] [box=331,230,272,67]:
+              - generic [ref=f11e153] [box=331,230,272,16]: Employee Name
+              - textbox "Type for hints..." [ref=f11e158] [box=332,255,271,40]
+            - generic [ref=f11e160] [box=627,230,272,67]:
+              - generic [ref=f11e161] [box=627,230,272,16]: Job Title
+              - generic [ref=f11e165] [cursor=pointer] [box=627,252,272,45]:
+                - generic [ref=f11e166] [box=628,266,232,18]: "-- Select --"
+                - generic [ref=f11e167] [box=859,257,39,35]: 
+            - generic [ref=f11e170] [box=923,230,272,67]:
+              - generic [ref=f11e171] [box=923,230,272,16]: Location
+              - generic [ref=f11e175] [cursor=pointer] [box=923,252,272,45]:
+                - generic [ref=f11e176] [box=924,266,232,18]: "-- Select --"
+                - generic [ref=f11e177] [box=1155,257,39,35]: 
+          - separator [ref=f11e179] [box=329,329,868,1]
+          - generic [ref=f11e180] [box=329,338,868,31]:
+            - button "Reset" [ref=f11e181] [cursor=pointer] [box=978,338,101,31]
+            - button "Search" [ref=f11e182] [cursor=pointer] [box=1090,338,107,31]
+      - generic [ref=f11e184] [box=304,412,918,649]:
+        - generic [ref=f11e185] [box=304,412,918,71]: (194) Records Found
+        - generic [ref=f11e189] [box=302,491,912,1168]:
+          - generic [ref=f11e191] [cursor=pointer] [box=314,499,204,276]:
+            - text: 
+            - paragraph [ref=f11e192] [box=330,523,172,28]: A8DCo 4Ys 010Z
+            - img "Profile Picture" [ref=f11e194] [box=371,563,90,90]
+            - text: 
+          - generic [ref=f11e196] [cursor=pointer] [box=542,499,204,276]:
+            - text: 
+            - paragraph [ref=f11e197] [box=558,523,172,28]: 123445 34 444444
+            - img "Profile Picture" [ref=f11e199] [box=599,563,90,90]
+            - text: 
+          - generic [ref=f11e201] [cursor=pointer] [box=770,499,204,276]:
+            - text: 
+            - paragraph [ref=f11e202] [box=786,523,172,28]: yedghjb1 ru84 90jsnd
+            - img "Profile Picture" [ref=f11e204] [box=827,563,90,90]
+            - text: 
+          - generic [ref=f11e206] [cursor=pointer] [box=998,499,204,276]:
+            - text: 
+            - paragraph [ref=f11e207] [box=1014,523,172,28]: Ranga Akunuri
+            - img "Profile Picture" [ref=f11e209] [box=1055,563,90,90]
+            - text: 
+          - generic [ref=f11e211] [cursor=pointer] [box=314,791,204,276]:
+            - text: 
+            - paragraph [ref=f11e212] [box=330,815,172,28]: Timothy Lewis Amiano
+            - img "Profile Picture" [ref=f11e214] [box=371,855,90,90]
+            - text: 
+          - generic [ref=f11e216] [cursor=pointer] [box=542,791,204,276]:
+            - text: 
+            - paragraph [ref=f11e217] [box=558,815,172,28]: Peter Mac Anderson
+            - img "Profile Picture" [ref=f11e219] [box=599,855,90,90]
+            - paragraph [ref=f11e220] [box=558,961,172,12]: Chief Financial Officer
+            - generic [ref=f11e221] [box=558,985,172,44]:
+              - generic [ref=f11e222] [box=569,993,24,28]: 
+              - generic [ref=f11e223] [box=601,993,118,28]:
+                - paragraph [ref=f11e224] [box=601,993,118,12]: Administration
+                - paragraph [ref=f11e225] [box=601,1009,118,12]: New York Sales Office
+          - generic [ref=f11e227] [cursor=pointer] [box=770,791,204,276]:
+            - text: 
+            - paragraph [ref=f11e228] [box=786,815,172,28]: AutoFirst554934 Upd1691 AutoLast554934
+            - img "Profile Picture" [ref=f11e230] [box=827,855,90,90]
+            - text: 
+          - generic [ref=f11e232] [cursor=pointer] [box=998,791,204,276]:
+            - text: 
+            - paragraph [ref=f11e233] [box=1014,815,172,28]: Ravi M B
+            - img "Profile Picture" [ref=f11e235] [box=1055,855,90,90]
+            - text: 
+          - generic [ref=f11e237] [cursor=pointer] [box=314,1083,204,276]:
+            - text: 
+            - paragraph [ref=f11e238] [box=330,1107,172,28]: Thomas Kutty Benny
+            - img "Profile Picture" [ref=f11e240] [box=371,1147,90,90]
+            - text: 
+          - generic [ref=f11e242] [cursor=pointer] [box=542,1083,204,276]:
+            - text: 
+            - paragraph [ref=f11e243] [box=558,1107,172,28]: Erin Boyd
+            - img "Profile Picture" [ref=f11e245] [box=599,1147,90,90]
+            - text: 
+          - generic [ref=f11e247] [cursor=pointer] [box=770,1083,204,276]:
+            - text: 
+            - paragraph [ref=f11e248] [box=786,1107,172,28]: Amelia Brown
+            - img "Profile Picture" [ref=f11e250] [box=827,1147,90,90]
+            - text: 
+          - generic [ref=f11e252] [cursor=pointer] [box=998,1083,204,276]:
+            - text: 
+            - paragraph [ref=f11e253] [box=1014,1107,172,28]: James Butler
+            - img "Profile Picture" [ref=f11e255] [box=1055,1147,90,90]
+            - text: 
+          - generic [ref=f11e257] [cursor=pointer] [box=314,1375,204,276]:
+            - text: 
+            - paragraph [ref=f11e258] [box=330,1399,172,28]: Charles Carter
+            - img "Profile Picture" [ref=f11e260] [box=371,1439,90,90]
+            - text: 
+          - generic [ref=f11e262] [cursor=pointer] [box=542,1375,204,276]:
+            - text: 
+            - paragraph [ref=f11e263] [box=558,1399,172,28]: David Coffey
+            - img "Profile Picture" [ref=f11e265] [box=599,1439,90,90]
+            - text: 
+    - generic [ref=f11e267] [box=256,1117,1014,53]:
+      - paragraph [ref=f11e268] [box=304,1117,918,17]: OrangeHRM OS 5.9.1
+      - paragraph [ref=f11e269] [box=304,1135,918,17]:
+        - text: © 2005 - 2026
+        - link "OrangeHRM, Inc" [ref=f11e270] [cursor=pointer] [box=704,1135,95,17]:
+          - /url: http://www.orangehrm.com/
+        - text: . All rights reserved.

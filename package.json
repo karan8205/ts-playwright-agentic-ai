@@ -1,0 +1,20 @@
+{
+  "name": "ts-playwright-agentic-ai",
+  "title": "ts playwright Agentic AI",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:report": "playwright show-report reports/html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Autonomous Playwright testing workflow with TypeScript",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
