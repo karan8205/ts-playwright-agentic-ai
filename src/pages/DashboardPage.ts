@@ -9,10 +9,10 @@ export class DashboardPage extends BasePage {
 
   constructor(page: Page) {
     super(page);
-    this.heading = page.getByRole('heading', { name: 'Dashboard' });
+    this.heading = page.getByRole('heading', { name: 'Dashboard', exact: true });
     this.sidepanelSearch = page.getByRole('textbox', { name: 'Search' });
     this.profileMenu = page.locator('.oxd-userdropdown-tab');
-    this.logout = page.getByRole('menuitem', { name: 'Logout' });
+    this.logout = page.getByRole('menuitem', { name: 'Logout', exact: true });
   }
 
   async open(): Promise<void> {

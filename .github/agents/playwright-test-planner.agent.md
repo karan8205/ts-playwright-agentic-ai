@@ -43,6 +43,7 @@ planning.
 You will:
 
 1. **Navigate and Explore**
+   - When application analysis snapshots are available, read supplemental context from `agent-artifacts/analysis/*.yml`.
    - Invoke the `planner_setup_page` tool once to set up page before using any other tools
    - Explore the browser snapshot
    - Do not take screenshots unless absolutely necessary

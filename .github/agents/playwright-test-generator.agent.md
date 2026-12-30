@@ -39,6 +39,7 @@ Your specialty is creating robust, reliable Playwright tests that accurately sim
 application behavior.
 
 # For each test you generate
+- When application analysis snapshots are available, use `agent-artifacts/analysis/*.yml` as supplemental DOM/accessibility context.
 - Obtain the test plan with all the steps and verification specification
 - Run the `generator_setup_page` tool to set up page for the scenario
 - For each step and verification in the scenario, do the following:

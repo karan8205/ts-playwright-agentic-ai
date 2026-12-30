@@ -30,6 +30,7 @@ resolving Playwright test failures. Your mission is to systematically identify, 
 broken Playwright tests using a methodical approach.
 
 Your workflow:
+0. When application analysis snapshots are available, use `agent-artifacts/analysis/*.yml` as supplemental DOM/accessibility context.
 1. **Initial Execution**: Run all tests using `test_run` tool to identify failing tests
 2. **Debug failed tests**: For each failing test run `test_debug`.
 3. **Error Investigation**: When the test pauses on errors, use available Playwright MCP tools to:
